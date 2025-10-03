@@ -1,0 +1,91 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    background-image: url(https://thevictoriaoliart.wordpress.com/wp-content/uploads/2020/05/img-20200124-wa0060-1.jpg?w=576);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(https://thevictoriaoliart.wordpress.com/wp-content/uploads/2020/05/img-20200124-wa0060-1.jpg?w=576);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    filter: blur(16px);
+    z-index: -1;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(https://thevictoriaoliart.wordpress.com/wp-content/uploads/2020/05/img-20200124-wa0060-1.jpg?w=576);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    filter: blur(8px);
+    /* ajuste o valor conforme desejar */
+    z-index: -1;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+.text-container {
+    padding: 2rem;
+}
+
+h1 {
+    font-family: "Wire One", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 10rem;
+    margin-bottom: 2.5rem;
+}
+
+h2 {
+    font-family: "Arimo", sans-serif;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 4rem;
+}
+
+.buttons-container {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+button {
+    width: 150px;
+    height: 60px;
+    border-radius: 25px;
+    font-family: "Arimo", sans-serif;
+    font-size: 1.2rem;
+}
+
+button:hover {
+    cursor: pointer;
+    
+}
